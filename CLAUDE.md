@@ -77,5 +77,6 @@ Releases: bump the version in **both** `package.json` and `public/manifest.json`
 
 ## Repo notes
 
-- This is not a git repo. The `v_*/`, `releases/` and `*.zip`/`dist.rar` files are archived release builds. Don't edit them. `.backup/pre-phase1/` through `pre-phase4/` hold copies of the sources (and, for phase 2, `backend/src`) from before each round of changes.
+- Git: `main` (releases) and `develop` (integration) on github.com/kumaranindian/eazy-sniffer-pro. Work on a feature branch off `develop` and merge back through a pull request. Don't commit to `main` or `develop` directly.
+- Git-ignored local files: `v_*/`, `releases/` and `*.zip`/`dist.rar` are archived release builds; don't edit them. `.backup/pre-phase1/` through `pre-phase4/` hold source copies from before the 2.0 rework.
 - Debugging capture: right-click inside the API Sniffer panel → Inspect to get the panel's console. The DevTools page's own console is reached by undocking DevTools and pressing Ctrl+Shift+I on it (DevTools-on-DevTools).
