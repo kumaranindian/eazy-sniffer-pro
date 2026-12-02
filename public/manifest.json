@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "API Sniffer Pro – Monitor, Inspect & Document APIs",
+  "version": "2.0.0",
+  "description": "Capture API calls in DevTools, find slow and failing endpoints, compare runs, and export to Postman, OpenAPI & HAR. Runs locally.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab"
+  ],
+  "optional_host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background/serviceWorker.js",
+    "type": "module"
+  },
+  "devtools_page": "devtools/devtools.html",
+  "action": {
+    "default_title": "API Sniffer Pro",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Sniffer Pro - Icon 128x128</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f0f0f0;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .instructions {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        /* Main Icon - 128x128 */
+        .icon {
+            width: 128px;
+            height: 128px;
+            background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 24px rgba(33, 150, 243, 0.4);
+            position: relative;
+            margin: 0 auto;
+        }
+
+        /* 404 Logo Image */
+        .logo-404 {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 6px;
+            filter: drop-shadow(0 3px 8px rgba(0,0,0,0.3));
+        }
+
+        /* API Text */
+        .api-text {
+            font-size: 10px;
+            font-weight: bold;
+            color: white;
+            letter-spacing: 1.5px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            margin-top: 2px;
+            line-height: 1.2;
+        }
+
+        /* Sniffer Badge */
+        .badge {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            padding: 3px 8px;
+            border-radius: 10px;
+            font-size: 8px;
+            font-weight: bold;
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* Network Icon */
+        .network-icon {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 20px;
+            height: 20px;
+        }
+
+        .network-icon svg {
+            width: 100%;
+            height: 100%;
+            fill: rgba(255, 255, 255, 0.5);
+        }
+
+        .download-info {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 500px;
+        }
+
+        .download-info h3 {
+            margin-top: 0;
+            color: #2196F3;
+        }
+
+        .download-info ol {
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        .download-info li {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="instructions">
+            <h2>📦 Store Icon (128x128)</h2>
+            <p><strong>Instructions:</strong></p>
+            <ol style="text-align: left; padding-left: 20px;">
+                <li>Press <strong>Win + Shift + S</strong> (Windows Snipping Tool)</li>
+                <li>Select and capture ONLY the icon below</li>
+                <li>Save as: <code>icon-128.png</code></li>
+                <li>Upload to Chrome Web Store</li>
+            </ol>
+        </div>
+
+        <div class="icon">
+            <!-- Network Icon -->
+            <div class="network-icon">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+            </div>
+
+            <!-- 404 Logo -->
+            <img src="https://i.imgur.com/placeholder.png" alt="404 Apps Logo" class="logo-404" 
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <div class="logo-404" style="display:none; width:60px; height:60px; background:rgba(255,255,255,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:24px; font-weight:900; color:white;">404</div>
+
+            <!-- API Text -->
+            <div class="api-text">API SNIFFER<br>PRO V1</div>
+
+            <!-- Badge -->
+            <div class="badge">by 404 Apps</div>
+        </div>
+
+        <div class="download-info">
+            <h3>✅ Ready to Use</h3>
+            <p>This icon is exactly 128x128 pixels and ready for Chrome Web Store submission.</p>
+            <p><strong>Features:</strong></p>
+            <ul style="text-align: left;">
+                <li>✓ 404 Apps branding</li>
+                <li>✓ Blue gradient background</li>
+                <li>✓ Clear "API PRO" text</li>
+                <li>✓ Professional design</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

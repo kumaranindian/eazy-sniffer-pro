@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary
+.cache/
+.temp/
+
+# Release archives (attach to GitHub Releases instead)
+*.zip
+*.rar
+v_*/
+releases/
+
+# Local pre-refactor copies (git history replaces these)
+.backup/
+
+# Backend build output and Firebase emulator data
+backend/lib/
+backend/.firebase/

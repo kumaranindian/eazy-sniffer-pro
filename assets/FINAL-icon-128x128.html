@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Sniffer Pro V1 - Icon 128x128</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #fFfffF;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .instructions {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            text-align: left;
+        }
+
+        .instructions h3 {
+            margin-top: 0;
+            color: #856404;
+        }
+
+        .instructions code {
+            background: #e60f0f;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+
+        /* Main Icon - 128x128 */
+        .icon {
+            width: 128px;
+            height: 128px;
+            background: linear-gradient(135deg, #f0f7fd 0%, #e5ecf3 100%);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 24px rgba(237, 240, 241, 0.4);
+            position: relative;
+            margin: 0 auto;
+        }
+
+        /* 404 Logo Image */
+        .logo-404 {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 4px;
+            filter: drop-shadow(0 3px 8px rgba(0,0,0,0.3));
+            object-fit: contain;
+        }
+
+        /* API Text */
+        .api-text {
+            font-size: 9px;
+            font-weight: bold;
+            color: rgb(12, 107, 231);
+            letter-spacing: 1.2px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            text-align: center;
+            line-height: 1.3;
+        }
+
+        /* Version Badge */
+        .version-badge {
+            position: absolute;
+            bottom: 6px;
+            right: 6px;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            padding: 2px 6px;
+            border-radius: 8px;
+            font-size: 7px;
+            font-weight: bold;
+            color: rgb(12, 107, 231);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .download-info {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 600px;
+        }
+
+        .download-info h3 {
+            margin-top: 0;
+            color: #2196F3;
+        }
+
+        .step {
+            background: #f8f9fa;
+            padding: 15px;
+            border-left: 4px solid #2196F3;
+            margin: 15px 0;
+        }
+
+        .step strong {
+            color: #2196F3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="instructions">
+            <h3>⚠️ IMPORTANT: Add Your Logo First!</h3>
+            <p><strong>Before capturing:</strong></p>
+            <ol>
+                <li>Save your 404 Apps logo as <code>404-logo.png</code> in the same folder as this HTML file</li>
+                <li>Or replace the <code>src="404-logo.png"</code> below with the full path to your logo</li>
+                <li>Refresh this page to see your logo</li>
+                <li>Then capture the icon below</li>
+            </ol>
+        </div>
+
+        <h2>API Sniffer Pro V1 - Store Icon (128x128)</h2>
+
+        <div class="icon">
+            <!-- 404 Logo - REPLACE THIS PATH WITH YOUR LOGO -->
+            <img src="404-logo.png" alt="404 Apps Logo" class="logo-404" 
+                 onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHZpZXdCb3g9IjAgMCA1MCA1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIyNSIgY3k9IjI1IiByPSIyMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjMpIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IndoaXRlIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSI+NDA0PC90ZXh0Pjwvc3ZnPg==';">
+
+            <!-- API Text -->
+            <div class="api-text">
+                API SNIFFER<br>
+                PRO V1
+            </div>
+
+            <!-- Version Badge -->
+            <div class="version-badge">v1.0</div>
+        </div>
+
+        <div class="download-info">
+            <h3>📸 How to Capture</h3>
+            
+            <div class="step">
+                <strong>Step 1:</strong> Save your 404 Apps logo
+                <ul>
+                    <li>Extract the logo from your brand image</li>
+                    <li>Save as <code>404-logo.png</code> (transparent background)</li>
+                    <li>Place in: <code>d:\workspace\eazy-sniffer\eazy-api-sniffer-pro\assets\</code></li>
+                </ul>
+            </div>
+
+            <div class="step">
+                <strong>Step 2:</strong> Refresh this page
+                <ul>
+                    <li>Press F5 to reload</li>
+                    <li>Your logo should now appear in the icon</li>
+                </ul>
+            </div>
+
+            <div class="step">
+                <strong>Step 3:</strong> Capture the icon
+                <ul>
+                    <li>Press <code>Win + Shift + S</code></li>
+                    <li>Capture ONLY the blue icon square above</li>
+                    <li>Save as: <code>icon-128.png</code></li>
+                </ul>
+            </div>
+
+            <div class="step">
+                <strong>Step 4:</strong> Upload to Chrome Web Store
+                <ul>
+                    <li>Go to Developer Dashboard</li>
+                    <li>Upload <code>icon-128.png</code> as store icon</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Sniffer Pro V1 - Promotional Tile 440x280</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f0f0f0;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .instructions {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            text-align: left;
+        }
+
+        /* Promotional Tile - 440x280 */
+        .promo-tile {
+            width: 440px;
+            height: 280px;
+            background: linear-gradient(135deg, #2196F3 0%, #00BCD4 100%);
+            border-radius: 16px;
+            padding: 30px;
+            box-sizing: border-box;
+            color: white;
+            box-shadow: 0 12px 32px rgba(33, 150, 243, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Background Pattern */
+        .promo-tile::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.3;
+        }
+
+        .promo-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Header */
+        .promo-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .promo-logo {
+            width: 55px;
+            height: 55px;
+            margin-right: 15px;
+            filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
+            object-fit: contain;
+        }
+
+        .promo-title-section {
+            flex: 1;
+        }
+
+        .promo-title {
+            font-size: 26px;
+            font-weight: 900;
+            text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+            line-height: 1;
+        }
+
+        .promo-subtitle {
+            font-size: 13px;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+
+        /* Features */
+        .promo-features {
+            list-style: none;
+            padding: 0;
+            margin: 18px 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .promo-features li {
+            font-size: 12px;
+            padding-left: 20px;
+            position: relative;
+            font-weight: 500;
+        }
+
+        .promo-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            font-size: 15px;
+            color: #FFD700;
+        }
+
+        /* Free Badge */
+        .free-badge {
+            background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.2) 100%);
+            backdrop-filter: blur(10px);
+            padding: 11px 18px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 13px;
+            margin-top: 14px;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .free-badge .emoji {
+            font-size: 16px;
+            margin-right: 5px;
+        }
+
+        /* Version Badge */
+        .version-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="instructions">
+            <h3>⚠️ Add Your 404 Apps Logo</h3>
+            <p>Save your logo as <code>404-logo.png</code> in this folder, then refresh the page.</p>
+        </div>
+
+        <h2>Promotional Tile (440x280)</h2>
+
+        <div class="promo-tile">
+            <div class="version-badge">v1.0</div>
+            
+            <div class="promo-content">
+                <div class="promo-header">
+                    <img src="404-logo.png" alt="404 Apps Logo" class="promo-logo"
+                         onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTUiIGhlaWdodD0iNTUiIHZpZXdCb3g9IjAgMCA1NSA1NSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIyNy41IiBjeT0iMjcuNSIgcj0iMjUiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4zKSIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LXNpemU9IjI0IiBmaWxsPSJ3aGl0ZSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiPjQwNDwvdGV4dD48L3N2Zz4=';">
+                    
+                    <div class="promo-title-section">
+                        <div class="promo-title">API SNIFFER PRO V1</div>
+                        <div class="promo-subtitle">HTTP/WebSocket Inspector</div>
+                    </div>
+                </div>
+                
+                <ul class="promo-features">
+                    <li>Capture API Calls</li>
+                    <li>Export to Postman</li>
+                    <li>Code Generation</li>
+                    <li>WebSocket Monitor</li>
+                    <li>Request Replay</li>
+                    <li>HAR/Swagger Export</li>
+                </ul>
+                
+                <div class="free-badge">
+                    <span class="emoji">🎉</span>
+                    <span>FREE PRO ACCESS Until January 1, 2026</span>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; background: white; padding: 20px; border-radius: 8px; max-width: 600px;">
+            <h3 style="color: #2196F3;">📸 Capture Instructions</h3>
+            <ol>
+                <li>Save your 404 Apps logo as <code>404-logo.png</code></li>
+                <li>Refresh this page (F5)</li>
+                <li>Press <code>Win + Shift + S</code></li>
+                <li>Capture the promotional tile above</li>
+                <li>Save as: <code>promo-tile-440x280.png</code></li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>

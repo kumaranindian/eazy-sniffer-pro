@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Sniffer Pro - Marquee 1400x560</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f0f0f0;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .instructions {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            max-width: 800px;
+        }
+
+        /* Marquee - 1400x560 */
+        .marquee {
+            width: 1400px;
+            height: 560px;
+            background: linear-gradient(135deg, #1976D2 0%, #2196F3 50%, #00BCD4 100%);
+            border-radius: 20px;
+            padding: 60px 80px;
+            box-sizing: border-box;
+            color: white;
+            box-shadow: 0 16px 48px rgba(33, 150, 243, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Background Pattern */
+        .marquee::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.08) 2px, transparent 2px);
+            background-size: 30px 30px;
+            opacity: 0.5;
+        }
+
+        /* Decorative Circles */
+        .circle-1 {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+            top: -100px;
+            right: -100px;
+        }
+
+        .circle-2 {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            bottom: -80px;
+            left: -80px;
+        }
+
+        .marquee-content {
+            position: relative;
+            z-index: 1;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Header Section */
+        .marquee-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .marquee-logo {
+            font-size: 120px;
+            font-weight: 900;
+            margin-right: 40px;
+            text-shadow: 0 6px 20px rgba(0,0,0,0.4);
+            letter-spacing: -5px;
+            font-family: 'Arial Black', sans-serif;
+            line-height: 1;
+        }
+
+        .marquee-logo .zero {
+            color: #FFD700;
+        }
+
+        .marquee-title-section {
+            flex: 1;
+        }
+
+        .marquee-title {
+            font-size: 64px;
+            font-weight: 900;
+            text-shadow: 0 4px 16px rgba(0,0,0,0.4);
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+
+        .marquee-subtitle {
+            font-size: 28px;
+            opacity: 0.95;
+            font-weight: 500;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .marquee-tagline {
+            font-size: 22px;
+            opacity: 0.9;
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        /* Features Grid */
+        .marquee-features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .feature-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .feature-desc {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        /* Free Banner */
+        .free-banner {
+            background: linear-gradient(135deg, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.25) 100%);
+            backdrop-filter: blur(15px);
+            padding: 20px 40px;
+            border-radius: 16px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 24px;
+            border: 3px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+            margin-top: 20px;
+        }
+
+        .free-banner .emoji {
+            font-size: 32px;
+            margin-right: 10px;
+        }
+
+        /* Version Badge */
+        .version-badge {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+        }
+
+        /* Company Badge */
+        .company-badge {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            font-size: 14px;
+            opacity: 0.8;
+            font-weight: 500;
+        }
+
+        .download-info {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 800px;
+        }
+
+        .download-info h3 {
+            margin-top: 0;
+            color: #2196F3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="instructions">
+            <h2>🌟 Marquee Promotional Tile (1400x560)</h2>
+            <p><strong>Instructions:</strong></p>
+            <ol style="text-align: left; padding-left: 20px;">
+                <li>Press <strong>Win + Shift + S</strong></li>
+                <li>Capture the ENTIRE marquee tile below</li>
+                <li>Save as: <code>marquee-1400x560.png</code></li>
+                <li>Upload to Chrome Web Store (optional - for featured listings)</li>
+            </ol>
+            <p><strong>Note:</strong> This is optional but highly recommended for better visibility in the Chrome Web Store.</p>
+        </div>
+
+        <div class="marquee">
+            <div class="circle-1"></div>
+            <div class="circle-2"></div>
+            <div class="version-badge">v1.0</div>
+            <div class="company-badge">by 404 Apps & Solutions</div>
+            
+            <div class="marquee-content">
+                <div class="marquee-header">
+                    <div class="marquee-logo">
+                        <span>4</span><span class="zero">0</span><span>4</span>
+                    </div>
+                    <div class="marquee-title-section">
+                        <div class="marquee-title">API SNIFFER PRO</div>
+                        <div class="marquee-subtitle">Professional HTTP/WebSocket Inspector</div>
+                        <div class="marquee-tagline">Make API Development Available</div>
+                    </div>
+                </div>
+                
+                <div class="marquee-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">📡</div>
+                        <div class="feature-title">Capture APIs</div>
+                        <div class="feature-desc">Real-time HTTP & WebSocket monitoring</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📤</div>
+                        <div class="feature-title">Export Anywhere</div>
+                        <div class="feature-desc">Postman, Swagger, HAR, Markdown</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💻</div>
+                        <div class="feature-title">Code Generation</div>
+                        <div class="feature-desc">JavaScript, Python, cURL & more</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔄</div>
+                        <div class="feature-title">Request Replay</div>
+                        <div class="feature-desc">Re-send captured requests instantly</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔍</div>
+                        <div class="feature-title">Advanced Filtering</div>
+                        <div class="feature-desc">Filter by method, domain, status</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📊</div>
+                        <div class="feature-title">Hierarchical View</div>
+                        <div class="feature-desc">Group by domain and request type</div>
+                    </div>
+                </div>
+                
+                <div class="free-banner">
+                    <span class="emoji">🎉</span>
+                    <span>FREE PRO ACCESS Until January 1, 2026 - All Premium Features Unlocked!</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="download-info">
+            <h3>✅ Ready for Featured Listing</h3>
+            <p>This marquee tile is exactly 1400x560 pixels - perfect for Chrome Web Store featured listings.</p>
+            <p><strong>Benefits of using this:</strong></p>
+            <ul style="text-align: left;">
+                <li>✓ Increases visibility in Chrome Web Store</li>
+                <li>✓ Shows all key features at a glance</li>
+                <li>✓ Professional, eye-catching design</li>
+                <li>✓ Highlights FREE promo offer</li>
+                <li>✓ Better chance of being featured by Google</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
